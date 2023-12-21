@@ -1,0 +1,903 @@
+{
+	"info": {
+		"_postman_id": "31638fe8-6bbd-40fc-9336-d324ce0df873",
+		"name": "Recipe_Service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27512681",
+		"_collection_link": "https://lunar-station-521845.postman.co/workspace/RecipeMockService~f375073b-d6f5-464c-9584-b094f2063e51/collection/27512681-31638fe8-6bbd-40fc-9336-d324ce0df873?action=share&creator=27512681&source=collection_link"
+	},
+	"item": [
+		{
+			"name": "Categories",
+			"item": [
+				{
+					"name": "To retrieve Category List",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/categories",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"categories"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve Category List",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://f2df5b6f-c162-48b6-a434-6ce5bdc0c834.mock.pstmn.io/categories",
+									"protocol": "https",
+									"host": [
+										"f2df5b6f-c162-48b6-a434-6ce5bdc0c834",
+										"mock",
+										"pstmn",
+										"io"
+									],
+									"path": [
+										"categories"
+									]
+								}
+							},
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\n  {\n    \"title\": \"Breakfast\",\n    \"url\": \"https://img.freepik.com/premium-photo/idly-idli-south-indian-main-breakfast-item-which-is-beautifully-arranged-black-plate_527904-2906.jpg\"\n  },\n  {\n    \"title\": \"Vegan\",\n    \"url\": \"https://images.immediate.co.uk/production/volatile/sites/30/2018/06/Vegan-salad-bowl-499145d.jpg\"\n  },\n  {\n    \"title\": \"Snacks\",\n    \"url\": \"https://img.freepik.com/free-photo/front-view-tasty-meat-burger-with-cheese-salad-dark-background_140725-89597.jpg\"\n  },\n  {\n    \"url\": \"https://t2p.fra1.digitaloceanspaces.com/16578846256021ypyc.png\",\n    \"title\": \"Lunch\"\n  },\n  {\n    \"url\": \"https://lh3.googleusercontent.com/b4_sX0xUtNcRm9wR3OG7PzcGGp0nlc0AFGKdhRjOjMax93NGAkc3hOtv8VMwg8kcJsGJWFV9V4ygnPcAUqRfm4MlG3BM7M48XzC2RAg=w512-rw\",\n    \"title\": \"Dessert\"\n  },\n  {\n    \"url\": \"https://pic.warmoven.in/catalog/product/cache/4e14bcb566d25893ae7201d4dbdc22fd/image/2287b12c/classic-belgian-chocolate-cake.jpg\",\n    \"title\": \"Cake\"\n  },\n  {\n    \"url\": \"https://www.cookwithmanali.com/wp-content/uploads/2020/05/Masala-Dosa-500x500.jpg\",\n    \"title\": \"Masala Dosa\"\n  },\n\n  {\n    \"url\": \"https://www.cookwithnabeela.com/wp-content/uploads/2023/02/CheeseBalls.webp\",\n\n    \"title\": \"Cheese Balls\"\n  }\n]"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Recipes",
+			"item": [
+				{
+					"name": "To retrieve Trending Recipes",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/trending",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"trending"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve Trending Recipes",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/trending",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"trending"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"image\": {\n            \"id\": 1,\n            \"link\": \"https://www.adventuresofanurse.com/wp-content/uploads/2017/01/Pasta-Carbonara-Cheesecake-Factory-720x405.jpg\"\n        },\n      \"name\": \"Pasta Carbonara\",\n        \"tags\": [\"Italian\", \"Pasta\", \"Comfort\"],\n        \"description\": \"Classic Italian pasta dish with creamy sauce and crispy bacon.\",\n        \"servings\": 2,\n        \"cookingTime\": 30,\n        \"caloriesPerServing\": 500\n    },\n    {\n        \"image\": {\n            \"id\": 2,\n            \"link\": \"https://hips.hearstapps.com/hmg-prod/images/chicken-tikka-masala1-1663341991.jpg?crop=0.683xw:1.00xh;0.221xw,0&resize=1200:*\"\n        },\n        \"name\": \"Chicken Tikka Masala\",\n        \"tags\": [\"Indian\", \"Curry\", \"Spicy\"],\n        \"description\": \"Spicy and flavorful grilled chicken in a rich tomato-based curry sauce.\",\n        \"servings\": 4,\n        \"cookingTime\": 40,\n        \"caloriesPerServing\": 600\n    },\n    {\n        \"image\": {\n            \"id\": 3,\n      \"link\": \"https://www.secondrecipe.com/wp-content/uploads/2022/05/avocado-toast.jpg\"\n        },\n        \"name\": \"Avocado Toast\",\n        \"tags\": [\"Breakfast\", \"Healthy\", \"Simple\"],\n        \"description\": \"Simple and nutritious toast topped with mashed avocado and seasonings.\",\n        \"servings\": 1,\n        \"cookingTime\": 35,\n        \"caloriesPerServing\": 150\n    },\n    {\n        \"image\": {\n            \"id\": 4,\n      \"link\": \"https://handletheheat.com/wp-content/uploads/2020/10/BAKERY-STYLE-CHOCOLATE-CHIP-COOKIES-9-637x637-1.jpg\"\n        },\n        \"name\": \"Chocolate Chip Cookies\",\n        \"tags\": [\"Desserts\", \"Baking\", \"Indulgent\"],\n        \"description\": \"Classic homemade cookies with gooey chocolate chips in every bite.\",\n        \"servings\": 12,\n        \"cookingTime\": 45,\n        \"caloriesPerServing\": 250\n    },\n    {\n        \"image\": {\n            \"id\": 5,\n      \"link\": \"https://www.foodnetwork.com/content/dam/images/food/fullset/2003/9/22/0/tm1a35_caprese_salad.jpg\"\n        },\n        \"name\": \"Caprese Salad\",\n        \"tags\": [\"Italian\", \"Salad\", \"Fresh\"],\n        \"description\": \"Refreshing salad made with fresh tomatoes, mozzarella, and basil.\",\n        \"servings\": 2,\n        \"cookingTime\": 25,\n        \"caloriesPerServing\": 150\n    },\n    {\n        \"image\": {\n            \"id\": 6,\n      \"link\": \"https://hips.hearstapps.com/hmg-prod/images/190307-fish-tacos-112-1553283299.jpg?crop=0.8888888888888888xw:1xh;center,top&resize=1200:*\"\n        },\n        \"name\": \"Fish Tacos\",\n        \"tags\": [\"Mexican\", \"Seafood\", \"Crispy\"],\n        \"description\": \"Delicious and crispy tacos filled with seasoned fish and toppings.\",\n        \"servings\": 3,\n        \"cookingTime\": 45,\n        \"caloriesPerServing\": 250\n    },\n    {\n        \"image\": {\n            \"id\": 7,\n      \"link\": \"https://www.jessicagavin.com/wp-content/uploads/2018/04/mango-salsa-4-1200.jpg\"\n        },\n        \"name\": \"Mango Salsa\",\n        \"tags\": [\"Snacks\", \"Fruit\", \"Zesty\"],\n        \"description\": \"Sweet and tangy salsa made with fresh mangoes, onions, and cilantro.\",\n        \"servings\": 4,\n        \"cookingTime\": 20,\n        \"caloriesPerServing\": 180\n    },\n    {\n        \"image\": {\n            \"id\": 8,\n      \"link\": \"https://www.cubesnjuliennes.com/wp-content/uploads/2021/01/Chinese-Beef-Stir-Fry-Recipe-500x500.jpg\"\n        },\n        \"name\": \"Beef Stir-Fry\",\n        \"tags\": [\"Asian\", \"Quick\", \"Savory\"],\n        \"description\": \"Flavorful stir-fried beef with colorful vegetables and a savory sauce.\",\n        \"servings\": 4,\n        \"cookingTime\": 60,\n        \"caloriesPerServing\": 450\n    },\n    {\n        \"image\": {\n            \"id\": 9,\n      \"link\": \"https://bigoven-res.cloudinary.com/image/upload/t_recipe-1280/spinach-and-feta-cheese-stuffed-chi-8.jpg\"\n        },\n        \"name\": \"Spinach and Feta Stuffed Chicken\",\n        \"tags\": [\"Healthy\", \"Chicken\", \"Cheesy\"],\n        \"description\": \"Tender chicken breasts filled with spinach and feta cheese, baked to perfection.\",\n        \"servings\": 2,\n        \"cookingTime\": 45,\n        \"caloriesPerServing\": 350\n    },\n    {\n        \"image\": {\n            \"id\": 10,\n      \"link\": \"https://www.cubesnjuliennes.com/wp-content/uploads/2021/02/The-Best-Guacamole-Recipe.jpg\"\n        },\n        \"name\": \"Guacamole\",\n        \"tags\": [\"Mexican\", \"Dips\", \"Creamy\"],\n        \"description\": \"Creamy and zesty dip made with ripe avocados, tomatoes, and lime juice.\",\n        \"servings\": 6,\n        \"cookingTime\": 45,\n        \"caloriesPerServing\": 450\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "To retrieve healthy recipes",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/healthy",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"healthy"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve healthy recipes",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/healthy",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"healthy"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"image\": {\n            \"id\": 1,\n            \"link\": \"https://www.whiskaffair.com/wp-content/uploads/2020/04/Sprouts-Salad-3.jpg\"\n        },\n        \"name\": \"Delicious Sprouts Salad\",\n        \"tags\": {\n            \"id\": 1,\n            \"name\": \"60 minutes or less\"\n        },\n        \"description\": \"Sprout Salad is a healthy, gluten-free, and vegan salad made with green moong bean sprouts and colourful vegetables.\",\n        \"user\": \"John Ray\",\n        \"date\": \"1st June\",\n        \"servings\": 1,\n        \"cookingTime\": 45,\n        \"caloriesPerServing\": 250\n    },\n    {\n        \"image\": {\n            \"id\": 2,\n            \"link\": \"https://c.ndtvimg.com/2022-12/nuaalk6o_carrot-juice_625x300_26_December_22.jpg\"\n        },\n        \"name\": \"Carrot Coriander Juice\",\n        \"tags\": {\n            \"id\": 1,\n            \"name\": \"60 minutes or less\"\n        },\n        \"description\": \"This wholesome detox drink is filled with vitamin C, antioxidants and beneficial plant compounds.\",\n        \"user\": \"Tim cook\",\n      \"date\": \"21st July\",\n        \"servings\": 1,\n        \"cookingTime\": 15,\n        \"caloriesPerServing\": 150\n    },\n    {\n        \"image\": {\n            \"id\": 3,\n            \"link\": \"https://c.ndtvimg.com/2020-07/pnm4sr58_quinoa-upma_625x300_29_July_20.jpg\"\n        },\n        \"name\": \"Jowar Upma\",\n        \"tags\": {\n            \"id\": 1,\n            \"name\": \"60 minutes or less\"\n        },\n        \"description\": \" This unique upma is packed with fibre, protein and essential minerals.\",\n        \"user\": \"Anu\",\n      \"date\": \"31st Dec\",\n        \"servings\": 2,\n        \"cookingTime\": 40,\n        \"caloriesPerServing\": 200\n    },\n    {\n        \"image\": {\n            \"id\": 4,\n            \"link\": \"https://c.ndtvimg.com/2023-03/sj88bc08_kheer_625x300_21_March_23.jpg\"\n        },\n        \"name\": \"Banana Kheer\",\n        \"tags\": {\n            \"id\": 1,\n            \"name\": \"60 minutes or less\"\n        },\n      \"description\": \"This banana kheer is a delicious recipe, which is not fulfill your dessert cravings, you can also have it in your breakfast.\",\n        \"user\": \"Sourav\",\n      \"date\": \"14th Nov\",\n        \"servings\": 1,\n        \"cookingTime\": 25,\n        \"caloriesPerServing\": 250\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "To retrieve Recipebox details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/recipebox",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"recipebox"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve Recipebox details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/recipebox",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipebox"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n      \"url\": \"https://pic.warmoven.in/catalog/product/cache/4e14bcb566d25893ae7201d4dbdc22fd/image/2287b12c/classic-belgian-chocolate-cake.jpg\",\n      \"title\": \"Cake\"\n    },\n    {\n      \"url\": \"https://www.cookwithmanali.com/wp-content/uploads/2020/05/Masala-Dosa-500x500.jpg\",\n      \"title\": \"Masala Dosa\"\n    },\n    {\n      \"url\": \"https://cdn3.foodviva.com/static-content/food-images/juice-recipes/blueberry-juice-recipe/blueberry-juice-recipe.jpg\",\n      \"title\": \"Berry Juice\"\n    },\n    {\n      \"url\": \"https://dwellbymichelle.com/wp-content/uploads/2021/03/DWELL-Samosa-Recipe.jpeg\",\n      \"title\": \"Samosa\"\n    },\n    {\n      \"url\": \"https://www.cookwithnabeela.com/wp-content/uploads/2023/02/CheeseBalls.webp\",\n      \"title\": \"Cheese Balls\"\n    },\n    {\n      \"url\": \"https://dwellbymichelle.com/wp-content/uploads/2021/03/DWELL-Samosa-Recipe.jpeg\",\n      \"title\": \"Samosa\"\n    },\n    {\n      \"url\": \"https://www.cookwithnabeela.com/wp-content/uploads/2023/02/CheeseBalls.webp\",\n      \"title\": \"Cheese Balls\"\n    }\n  ]"
+						}
+					]
+				},
+				{
+					"name": "To retrieve Exploremore details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/exploremore",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"exploremore"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve Exploremore details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/exploremore",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"exploremore"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n      \"url\": \"https://img.freepik.com/premium-photo/delicious-bbq-kebab-grilling-open-grill_795881-421.jpg?w=2000\",\n      \"title\": \"Grilling & BBQ\"\n    },\n    {\n      \"url\": \"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFaqUZq8sFt_Bt25W08Ytk6HqSuHMAS0ue8g5SA3oSYPCXHdmj3rskR-z2brvgEZYwrJgPcsdSbd0&usqp=CAU&ec=48600113\",\n      \"title\": \"International Eats\"\n    },\n    {\n      \"url\": \"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq-4xjzNh4izyLenX7eEPx52KnzfOHZRPug7DHubNC3A&usqp=CAU&ec=48600113\",\n      \"title\": \"Confectionary\"\n    },\n    {\n      \"url\": \"https://imgstore.sndimg.com/f_auto,c_thumb,q_55,w_250,ar_1:1/foodcom/images/b968c752-8018-429d-aa68-b0baf71a9129.jpg\",\n      \"title\": \"Quick & Easy\"\n    },\n    {\n      \"url\": \"https://img.freepik.com/premium-photo/indian-hindu-veg-thali-food-platter-selective-focus_466689-35567.jpg\",\n      \"title\": \"Community Picks\"\n    }\n  ]"
+						}
+					]
+				},
+				{
+					"name": "To retrieve recipeoftheday details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/recipeoftheday",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"recipeoftheday"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve recipeoftheday details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/recipeoftheday",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipeoftheday"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n        \"image\": {\n            \"id\": 1,\n            \"url\": \"https://image1\"\n        },\n        \"recipe_title\": \"Thayir Semiya Recipe (Curd Semiya)\",\n        \"description\": \"Thayir Semiya or Curd Vermicelli is a quick dish which you can make for lunch. If you are bored of eating curd rice everyday, you can always make this Thayir semiya or curd semiya for a change. In South India, people consume curd everyday. \",\n        \"dietary_restriction\": \"Vegetarian\",\n            \"reviews\": {\n                \"id\": 1,\n                \"rating\": 4.5,\n                \"review\": \"Good Recipe\"\n            }\n    }\n]"
+						}
+					]
+				},
+				{
+					"name": "To retrieve Seasonal Recipe Details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/seasonal",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"seasonal"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve Seasonal Recipe Details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/seasonal",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"seasonal"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\n    {\n      \"url\": \"https://afoodloverskitchen.com/wp-content/uploads/oreo-cookie-ice-cream-f1.jpg\",\n      \"title\": \"Oreo Icecream\"\n    },\n    {\n      \"url\": \"https://www.thespruceeats.com/thmb/2OtSFFC5_A1AHmWFi2GQ29t_L2o=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/mango-mojito-recipe-5197855-hero-01-8a9be17c165242c39b2cb88d401d266f.jpg\",\n      \"title\": \"Mango Mojito\"\n    },\n    {\n      \"url\": \"https://lifemadesweeter.com/strawberry-smoothie/easy-strawberry-smoothie-recipe-vegan-whole30-paleo-keto/\",\n      \"title\": \"Strawberry Smoothie\"\n    },\n    {\n      \"url\": \"https://pbs.twimg.com/media/ERKYdzIXkAYMyW3.png\",\n      \"title\": \"Breakfast\"\n    },\n    {\n      \"url\": \"https://pbs.twimg.com/media/EY9p4YCXQAMosnQ?format=jpg&name=large\",\n      \"title\": \"Vegan\"\n    },\n    {\n      \"url\": \"https://dwellbymichelle.com/wp-content/uploads/2021/03/DWELL-Samosa-Recipe.jpeg\",\n      \"title\": \"Samosa\"\n    },\n    {\n      \"url\": \"https://www.cookwithnabeela.com/wp-content/uploads/2023/02/CheeseBalls.webp\",\n      \"title\": \"Cheese Balls\"\n    },\n    {\n      \"url\": \"https://lifemadesweeter.com/strawberry-smoothie/easy-strawberry-smoothie-recipe-vegan-whole30-paleo-keto/\",\n      \"title\": \"Strawberry Smoothie\"\n    },\n    {\n      \"url\": \"https://pbs.twimg.com/media/ERKYdzIXkAYMyW3.png\",\n      \"title\": \"Breakfast\"\n    },\n    {\n      \"url\": \"https://afoodloverskitchen.com/wp-content/uploads/oreo-cookie-ice-cream-f1.jpg\",\n      \"title\": \"Oreo Icecream\"\n    }\n  ]"
+						}
+					]
+				},
+				{
+					"name": "To retrieve particular Recipe Details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/recipe/1",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"recipe",
+								"1"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve particular Recipe Details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/x-www-form-urlencoded",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/recipe/1",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipe",
+										"1"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"images\": [\n        \"https://as2.ftcdn.net/v2/jpg/04/18/22/51/1000_F_418225186_OCtaNADfMMtBWBwTTOTJYcyjuRMQIqjW.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/05/61/99/31/1000_F_561993196_aQ9lImbPpMfzk9pbKtsPJVa6nkYnclqw.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/05/85/82/78/1000_F_585827817_BemqdFvXpelRxH2Rx1zAy3ICS90clImU.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/01/59/58/23/1000_F_159582393_V5njrNK9jl2UCcu7y4UX9xHAbLdKWT9r.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/00/61/38/71/1000_F_61387195_iCC0frNZOKGh43kCKib5qEFeW29LU4D2.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/02/08/31/11/1000_F_208311132_rFxbsCNFb2HVdpSS4vzDnsfrJ8T0WtfE.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/04/18/22/51/1000_F_418225186_OCtaNADfMMtBWBwTTOTJYcyjuRMQIqjW.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/05/61/99/31/1000_F_561993196_aQ9lImbPpMfzk9pbKtsPJVa6nkYnclqw.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/05/85/82/78/1000_F_585827817_BemqdFvXpelRxH2Rx1zAy3ICS90clImU.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/01/59/58/23/1000_F_159582393_V5njrNK9jl2UCcu7y4UX9xHAbLdKWT9r.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/00/61/38/71/1000_F_61387195_iCC0frNZOKGh43kCKib5qEFeW29LU4D2.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/02/08/31/11/1000_F_208311132_rFxbsCNFb2HVdpSS4vzDnsfrJ8T0WtfE.jpg\"\n    ],\n    \"recipe_id\": 1,\n    \"title\": \"Hyderabadi Biryani\",\n    \"description\": \"Hyderabadi Biryani is a popular Indian rice dish with origins in the city of Hyderabad. It is a flavorful and aromatic rice preparation made with basmati rice, meat (usually chicken or mutton), and a blend of spices. The dish is known for its rich taste, tender meat, and fragrant rice, making it a favorite among biryani lovers.\",\n    \"cuisine\": \"Indian\",\n    \"dietary_restriction\": \"Non-Vegetarian\",\n    \"cooking_time\": \"Total in 2 hours\",\n    \"instructions\": \"To prepare Hyderabadi Biryani, start by marinating the meat with yogurt and a mix of spices like ginger, garlic, red chili powder, turmeric, and garam masala. Allow it to marinate for at least 1 hour or overnight for enhanced flavors. In a separate pot, parboil the basmati rice with whole spices like cinnamon, cardamom, and cloves. Once the rice is partially cooked, drain the water and keep it aside. Next, layer the marinated meat and partially cooked rice in a heavy-bottomed pot, alternating between the two layers. Drizzle saffron-infused milk and ghee over the layers to enhance the aroma. Cover the pot tightly and cook on low heat until the rice and meat are fully cooked and flavors have infused together. Finally, garnish the Biryani with fried onions, mint leaves, and coriander leaves. Serve the delicious Hyderabadi Biryani hot with raita or salan for a complete and satisfying meal.\",\n    \"serving\": \"4-6\",\n    \"difficulty\": \"Hard\",\n    \"average_rating\": \"4.8\",\n    \"calorie\": \"500\",\n    \"additional_info\": \"Flavorful and Aromatic\",\n    \"ingredients\": [\n        {\n            \"id\": 3,\n            \"name\": \"basmati rice\",\n            \"recipeIngredients\": {\n                \"quantity\": \"2\",\n                \"unitofmeasurement\": \"cups\"\n            }\n        },\n        {\n            \"id\": 4,\n            \"name\": \"chicken or mutton\",\n            \"recipeIngredients\": {\n                \"quantity\": \"500\",\n                \"unitofmeasurement\": \"grams\"\n            }\n        },\n        {\n            \"id\": 5,\n            \"name\": \"yogurt\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 6,\n            \"name\": \"ginger-garlic paste\",\n            \"recipeIngredients\": {\n                \"quantity\": \"2\",\n                \"unitofmeasurement\": \"tablespoons\"\n            }\n        },\n        {\n            \"id\": 7,\n            \"name\": \"red chili powder\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        },\n        {\n            \"id\": 8,\n            \"name\": \"turmeric powder\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/2\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        },\n        {\n            \"id\": 9,\n            \"name\": \"garam masala\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        },\n        {\n            \"id\": 10,\n            \"name\": \"saffron\",\n            \"recipeIngredients\": {\n                \"quantity\": \"a pinch\",\n                \"unitofmeasurement\": \"\"\n            }\n        },\n        {\n            \"id\": 11,\n            \"name\": \"milk\",\n            \"recipeIngredients\": {\n                \"quantity\": \"2\",\n                \"unitofmeasurement\": \"tablespoons\"\n            }\n        },\n        {\n            \"id\": 12,\n            \"name\": \"ghee\",\n            \"recipeIngredients\": {\n                \"quantity\": \"2\",\n                \"unitofmeasurement\": \"tablespoons\"\n            }\n        },\n        {\n            \"id\": 13,\n            \"name\": \"onions\",\n            \"recipeIngredients\": {\n                \"quantity\": \"2\",\n                \"unitofmeasurement\": \"large\"\n            }\n        },\n        {\n            \"id\": 14,\n            \"name\": \"mint leaves\",\n            \"recipeIngredients\": {\n                \"quantity\": \"a handful\",\n                \"unitofmeasurement\": \"\"\n            }\n        },\n        {\n            \"id\": 15,\n            \"name\": \"coriander leaves\",\n            \"recipeIngredients\": {\n                \"quantity\": \"a handful\",\n                \"unitofmeasurement\": \"\"\n            }\n        }\n    ],\n    \"reviews\": [\n        {\n            \"id\": 2,\n            \"rating\": 5,\n            \"review\": \"Amazing Biryani! Loved the flavors.\"\n        },\n        {\n            \"id\": 3,\n            \"rating\": 4,\n            \"review\": \"Delicious and aromatic. A must-try!\"\n        }\n    ]\n}"
+						},
+						{
+							"name": "To retrieve particular Recipe Details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/recipe/2",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipe",
+										"2"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"images\": [\n        \"https://as1.ftcdn.net/v2/jpg/00/27/57/96/1000_F_27579652_tM7V4fZBBw8RLmZo0Bi8WhtO2EosTRFD.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/02/50/72/86/1000_F_250728620_ZjpneuafXsHBOWw1qKbt5HbUDJ0F8oaY.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/01/33/61/72/1000_F_133617244_dWdivRXwoLVzowl1kn3iFP9JGcuNd8n6.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/03/17/81/23/1000_F_317812346_N0cSTI8cyxwj6QYbFNmf9ZUCIBPlso85.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/00/60/44/76/1000_F_60447666_qrATNDQHa7wZzGXIKIcQkuvqqpAFxRUd.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/02/20/63/99/1000_F_220639904_NcFKVLfZgP2im6TblBpQvkSjta4Gn7I0.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/00/27/57/96/1000_F_27579652_tM7V4fZBBw8RLmZo0Bi8WhtO2EosTRFD.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/02/50/72/86/1000_F_250728620_ZjpneuafXsHBOWw1qKbt5HbUDJ0F8oaY.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/01/33/61/72/1000_F_133617244_dWdivRXwoLVzowl1kn3iFP9JGcuNd8n6.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/03/17/81/23/1000_F_317812346_N0cSTI8cyxwj6QYbFNmf9ZUCIBPlso85.jpg\",\n        \"https://as1.ftcdn.net/v2/jpg/00/60/44/76/1000_F_60447666_qrATNDQHa7wZzGXIKIcQkuvqqpAFxRUd.jpg\",\n        \"https://as2.ftcdn.net/v2/jpg/02/20/63/99/1000_F_220639904_NcFKVLfZgP2im6TblBpQvkSjta4Gn7I0.jpg\"\n    ],\n    \"recipe_id\": 2,\n    \"title\": \"Pizza\",\n    \"description\": \"Pizza is a popular Italian dish that consists of a round, flattened base of dough topped with tomato sauce, cheese, and various toppings. It is typically baked in an oven until the cheese is melted and bubbly. Pizza is known for its versatility and wide range of flavors, making it a favorite food worldwide.\",\n    \"cuisine\": \"Italian\",\n    \"dietary_restriction\": \"Vegetarian\",\n    \"cooking_time\": \"30-40 Mins\",\n    \"instructions\": \"To prepare Pizza, start by preparing the dough using flour, yeast, water, salt, and olive oil. Let the dough rise for a couple of hours. Meanwhile, prepare the tomato sauce by sautéing garlic and onions, then adding canned tomatoes, herbs, and spices. Roll out the dough into a round shape and spread the tomato sauce evenly. Add grated cheese and your choice of toppings, such as vegetables, meats, or seafood. Bake the pizza in a preheated oven until the crust is golden and the cheese is melted. Slice the pizza and serve hot.\",\n    \"serving\": \"2-4\",\n    \"difficulty\": \"Moderate\",\n    \"average_rating\": \"4.5\",\n    \"calorie\": \"300 - 500\",\n    \"additional_info\": \"Quick and Delicious\",\n    \"ingredients\": [\n        {\n            \"id\": 1,\n            \"name\": \"Pizza dough\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1\",\n                \"unitofmeasurement\": \"ball\"\n            }\n        },\n        {\n            \"id\": 2,\n            \"name\": \"Tomato sauce\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/2\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 3,\n            \"name\": \"Mozzarella cheese\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 4,\n            \"name\": \"Pepperoni\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/2\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 5,\n            \"name\": \"Mushrooms\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/2\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 6,\n            \"name\": \"Onions\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/4\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 7,\n            \"name\": \"Bell peppers\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/4\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 8,\n            \"name\": \"Olives\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/4\",\n                \"unitofmeasurement\": \"cup\"\n            }\n        },\n        {\n            \"id\": 9,\n            \"name\": \"Oregano\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/2\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        },\n        {\n            \"id\": 10,\n            \"name\": \"Basil\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/2\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        },\n        {\n            \"id\": 11,\n            \"name\": \"Garlic powder\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/4\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        },\n        {\n            \"id\": 12,\n            \"name\": \"Salt\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/4\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        },\n        {\n            \"id\": 13,\n            \"name\": \"Black pepper\",\n            \"recipeIngredients\": {\n                \"quantity\": \"1/4\",\n                \"unitofmeasurement\": \"teaspoon\"\n            }\n        }\n    ]\n}"
+						},
+						{
+							"name": "To retrieve particular Recipe Details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/recipe/1234#",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipe",
+										"1234"
+									],
+									"hash": ""
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "\"Invalid Recipe Id. Please enter correct recipe id\""
+						},
+						{
+							"name": "To retrieve particular Recipe Details",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/recipe/80023",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipe",
+										"80023"
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "\"No recipe is found with given details\""
+						}
+					]
+				},
+				{
+					"name": "To add new recipe",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/recipe",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"recipe"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To add new recipe",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"name\": \"Chana Dal Pulao Recipe\",\r\n  \"description\": \"Chana Dal Pulao is a traditional Punjabi Cuisine recipe specially prepared on festive occasions like Lohri and Dusshera\",\r\n  \"preparationSteps\": \"To begin making the Chana Dal Pulao, first wash and soak rice for 30 minutes or so before cooking. Similarly clean, wash and soak bengal gram in water for at least 1 hour.Next heat oil in pressure cooker over medium heat. Add cumin seeds and saute for few seconds till they turn brown in color.Add the dry red chilies, green chilies and saute for a minute or so. Add the sliced onions and saute till they turn golden brown in color.Once the onion is sauteed, add the chopped tomatoes, saute till tomato turn soft and mushy. Add salt, turmeric powder and biryani pulao masala, saute once again for few seconds.Now drain the soaked rice and Bengal gram dal. Add the rice and lentil in the pressure cooker along with 2 cups of water.Stir to combine. Close the lid of the pressure cooker, put the weight on and let pulao cook over medium heat for one or two whistle.Turn off the heat and let the steam escape naturally from the pressure cooker. Open the lid of the pressure cooker, add the lemon juice and combine with a spoon. Serve Chana Dal Pulao Recipe along with Tomato Onion Raita and Satvik Carrot Sprout Salad for the wholesome lunch.\",\r\n  \"cookingTime\": 50,\r\n  \"servings\": 2,\r\n  \"difficultLevel\": \"High\",\r\n  \"averageRating\": 4.3,\r\n  \"creationDate\": \"2023-07-12T09:29:49.432Z\",\r\n  \"lastModifiedDate\": \"2023-07-12T09:29:49.432Z\",\r\n  \"caloriesPerServing\": 400,\r\n  \"dietaryRestriction\": \"Vegeterian\",\r\n  \"image\": {\r\n    \"id\": 8,\r\n    \"url\": \"https://image8\"\r\n          }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{url}}/recipe",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipe"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "\"Recipe details saved successfully\""
+						},
+						{
+							"name": "To add new recipe",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"name\": \"Chana Dal Pulao Recipe\",\r\n  \"description\": \"Chana Dal Pulao is a traditional Punjabi Cuisine recipe specially prepared on festive occasions like Lohri and Dusshera\",\r\n  \"difficultLevel\": \"High\",\r\n  \"averageRating\": 4.3,\r\n  \"creationDate\": \"2023-07-12T09:29:49.432Z\",\r\n  \"lastModifiedDate\": \"2023-07-12T09:29:49.432Z\",\r\n  \"caloriesPerServing\": 400,\r\n  \"dietaryRestriction\": \"Vegeterian\",\r\n  \"image\": {\r\n    \"id\": 8,\r\n    \"url\": \"https://image8\"\r\n          }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{url}}/recipe",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"recipe"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "\"Invalid Input, some of the mandatory fields are missing\""
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Reviews",
+			"item": [
+				{
+					"name": "To retrieve all reviews",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/reviews",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"reviews"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "To retrieve all reviews",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/reviews",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"reviews"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "[\r\n    {\r\n    \"review_id\": 1,\r\n    \"review_text\": \"Good Recipe\",\r\n    \"rating\": 3,\r\n    \"user\": {\r\n        \"userid\": 8,\r\n        \"username\": \"Jon Ray\"\r\n            }\r\n    },\r\n    {\r\n    \"review_id\": 2,\r\n    \"review_text\": \"Delicious!\",\r\n    \"rating\": 4,\r\n    \"user\": {\r\n        \"userid\": 4,\r\n        \"username\": \"Alice\"\r\n            }\r\n    },\r\n    {\r\n    \"review_id\": 3,\r\n    \"review_text\": \"I'll definitely try this!\",\r\n    \"rating\": 5,\r\n    \"user\": {\r\n        \"userid\": 4,\r\n        \"username\": \"Sarah\"\r\n            }\r\n    },\r\n    {\r\n    \"review_id\": 4,\r\n    \"review_text\": \"Great job!\",\r\n    \"rating\": 2,\r\n    \"user\": {\r\n        \"userid\": 4,\r\n        \"username\": \"Mike\"\r\n            }\r\n    },\r\n    {\r\n    \"review_id\": 5,\r\n    \"review_text\": \"Yummy!\",\r\n    \"rating\": 4,\r\n    \"user\": {\r\n        \"userid\": 4,\r\n        \"username\": \"Emily\"\r\n            }\r\n    },\r\n    {\r\n    \"review_id\": 6,\r\n    \"review_text\": \"Perfect for any occasion\",\r\n    \"rating\": 5,\r\n    \"user\": {\r\n        \"userid\": 4,\r\n        \"username\": \"Mark\"\r\n            }\r\n    },\r\n    {\r\n    \"review_id\": 7,\r\n    \"review_text\": \"Can't wait to make it!\",\r\n    \"rating\": 3,\r\n    \"user\": {\r\n        \"userid\": 4,\r\n        \"username\": \"Linda\"\r\n            }\r\n    },\r\n    {\r\n    \"review_id\": 8,\r\n    \"review_text\": \"Amazing flavors!\",\r\n    \"rating\": 4,\r\n    \"user\": {\r\n        \"userid\": 4,\r\n        \"username\": \"Alex\"\r\n            }\r\n    }\r\n\r\n]"
+						}
+					]
+				},
+				{
+					"name": "Add new Review",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{url}}/review",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"review"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Add new Review",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"rating\": 4.5,\r\n  \"review_text\": \"Nice Recipe\",\r\n  \"user\": {\r\n      \"username\":\"Jack\"\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{url}}/review",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"review"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "\" Comment added successfully with as Nice Recipe by Jack\""
+						},
+						{
+							"name": "Add new Review",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"name": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"rating\": 4.5,\r\n  \"review_text\": \"Good Recipe\",\r\n  \"user\": {\r\n      \"username\":\"Jack Roy\"\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{url}}/reviews",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"reviews"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								}
+							],
+							"cookie": [],
+							"body": "\"Comment added successfully with as Good Recipe by Jack Roy\""
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "To retrieve User details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/userprofile",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"userprofile"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "To add new User data",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/userdata",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"userdata"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "oauth2",
+		"oauth2": [
+			{
+				"key": "accessTokenUrl",
+				"value": "https://api.recipeeasy.com/oauth2/authorize",
+				"type": "string"
+			},
+			{
+				"key": "authUrl",
+				"value": "https://api.recipeeasy.com/oauth2/authorize",
+				"type": "string"
+			},
+			{
+				"key": "tokenName",
+				"value": "Recipe Token",
+				"type": "string"
+			},
+			{
+				"key": "refreshRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "tokenRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "authRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "challengeAlgorithm",
+				"value": "S256",
+				"type": "string"
+			},
+			{
+				"key": "grant_type",
+				"value": "authorization_code",
+				"type": "string"
+			},
+			{
+				"key": "addTokenTo",
+				"value": "queryParams",
+				"type": "string"
+			},
+			{
+				"key": "client_authentication",
+				"value": "header",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "https://api.recipeeasy.com"
+		}
+	]
+}
