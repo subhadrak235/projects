@@ -1,0 +1,1 @@
+create table departements(id int, name varchar(20));

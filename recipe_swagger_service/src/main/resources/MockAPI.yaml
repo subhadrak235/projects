@@ -1,0 +1,508 @@
+openapi: 3.0.0
+info:
+  version: 1.0.0
+  title: Swagger Docs
+  description: 'API Documentation for the RecipeEasy Application'
+servers:
+  - url: "https://api.recipeeasy.com"
+paths:
+  /categories:
+    get:
+      tags:
+        - Category
+      summary: To retrieve category names
+      operationId: getCategoryName
+      responses:
+        '200':
+          description: Successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  image:
+                    type: string
+                    format: url
+                  categorylistName:
+                    type: string
+
+  /trending:
+    get:
+      tags:
+        - Recipe
+      summary: To get all the Trending Recipes
+      operationId: getTrendingRecipe
+      responses:
+        '200':
+          description: Successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  image:
+                    type: string
+                    format: url
+                  name:
+                    type: string
+                  tags:
+                    $ref: '#/components/schemas/Tags'
+                  description:
+                    type: string
+                  servings:
+                    type: integer
+                  cookingTime:
+                    type: integer
+                  caloriesPerServing:
+                    type: integer
+
+  /healthy:
+    get:
+      tags:
+        - Recipe
+      summary: To get all the Healthy Recipes
+      operationId: getHealthyRecipe
+      responses:
+        '200':
+          description: Successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  image:
+                    type: string
+                    format: url
+                  name:
+                    type: string
+                  tags:
+                    $ref: '#/components/schemas/Tags'
+                  description:
+                    type: string
+                  servings:
+                    type: integer
+                  cookingTime:
+                    type: integer
+                  caloriesPerServing:
+                    type: integer
+  /recipe:
+    post:
+      tags:
+        - Recipe
+      summary: To add new recipe to the database
+      operationId: addNewRecipe
+      responses:
+        '201':
+          description: Details saved successfully
+          content:
+            application/json:
+              schema:
+                type: string
+        '405':
+          description: Invalid Input
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  description: Provide title of the recipe
+                  type: string
+                description:
+                  description: Provide description for the Recipe
+                  type: string
+                preparationSteps:
+                  description: Provide process to prepare the Recipe
+                  type: string
+                cookingTime:
+                  description: Provide time required to cook the recipe
+                  type: integer
+                servings:
+                  description: Input for how many servings recipe can be made with given details
+                  type: integer
+                difficultLevel:
+                  description: Provide difficultness of the Recipe
+                  type: string
+                averageRating:
+                  description: Provide rating for the Recipe
+                  type: number
+                  format: decimal
+                creationDate:
+                  description: Takes time at which recipe is created
+                  type: string
+                  format: date-time
+                lastModifiedDate:
+                  description: Takes time at which recipe is updated
+                  type: string
+                  format: date-time
+                caloriesPerServing:
+                  description: Input for how many calories will come for one serving of recipe
+                  type: integer
+                dietaryRestriction:
+                  description: Provide dietaryRestriction of the Recipe
+                  type: string
+                image:
+                  description: Provide images related to the Recipe
+                  type: string
+                  format: url
+
+  /recipebox:
+    get:
+      tags:
+        - Recipe
+      summary: To get recipe names list in Recipe Box Header
+      operationId: getRecipeBox
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  images:
+                    type: string
+                    format: url
+                  recipenamesList:
+                    type: string
+  /exploremore:
+    get:
+      tags:
+        - Recipe
+      summary: To get recipe names list in Explore More Header
+      operationId: getExploreMore
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  images:
+                    type: string
+                    format: url
+                  recipenamesList:
+                    type: string
+  /seasonal:
+    get:
+      tags:
+        - Recipe
+      summary: To get seasonal recipe names list in Seasonal Recipe           Header
+      operationId: getSeasonalRecipe
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  images:
+                    type: string
+                    format: url
+                  seasonalrecipenamesList:
+                    type: string
+  /explore:
+    get:
+      tags:
+        - Recipe
+      summary: To get recipe names along with some details in Explore recipes
+      operationId: getRecipes
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  images:
+                    type: string
+                    format: url
+                  title:
+                    type: string
+                  dietaryRestriction:
+                    type: string
+                  cookingTime:
+                    type: integer
+                  difficultLevel:
+                    type: string
+  /recipeoftheday:
+    get:
+      tags:
+        - Recipe
+      summary: To get dish of the day from the category
+      operationId: getRecipeoftheDay
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  images:
+                    type: string
+                    format: url
+                  title:
+                    type: string
+                  description:
+                    type: string
+                  dietaryRestriction:
+                    type: string
+                  reviews:
+                    $ref: '#/components/schemas/Review'
+  /recipe/{recipeid}:
+    get:
+      tags:
+        - Recipe
+      summary: Fethes about Recipe in detail
+      operationId: getRecipeDetail
+      parameters:
+        - name: recipeid
+          in: path
+          description: ID of Recipe to return it's details
+          required: true
+          schema:
+            type: integer
+            format: int64
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  images:
+                    $ref: '#/components/schemas/Images'
+                  recipeDetails:
+                    $ref: '#/components/schemas/Recipes'
+                  ingredients:
+                    type: object
+                    properties:
+                      id:
+                        type: integer
+                      name:
+                        type: string
+                      recipeIngredients:
+                        type: object
+                        properties:
+                          quantity:
+                            type: string
+                          unitofmeasurement:
+                            type: string
+                  reviews:
+                    $ref: '#/components/schemas/Review'
+        '400':
+          description: Invalid Recipe Id. Please enter correct recipe id
+        '404':
+          description: No recipe is found with given details
+
+
+  /userprofile:
+    get:
+      tags:
+        - Users
+      summary: To retrieve details present in User Profile
+      operationId: getUserDetails
+      responses:
+        '200':
+          description: Successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Users'
+  /userdata:
+    post:
+      tags:
+        - Users
+      summary: To add details related to the User
+      operationId: addUserDetails
+      responses:
+        '201':
+          description: Created Successfully
+          content:
+            application/json:
+              schema:
+                type: string
+        '405':
+          description: Invalid Input
+
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                firstname:
+                  description: Please provide your firstname
+                  type: string
+                lastname:
+                  description: Please provide your lastname
+                  type: string
+                gender:
+                  description: Please provide your gender
+                  type: string
+                phonenumber:
+                  description: Please provide provide your Phonenumber
+                  type: integer
+                speciality:
+                  description: Please provide your Speciality
+                  type: integer
+                location:
+                  description: Please provide your Location
+                  type: string
+                RegistrationDate:
+                  description: Takes time at which user has registered to the Website
+                  type: string
+                  format: date-time
+  /reviews:
+    get:
+      tags:
+        - Comments
+      summary: To get all comments related to Recipe
+      operationId: getComments
+      parameters:
+        - name: page
+          in: query
+          description: Page Number
+          schema:
+            type: integer
+        - name: limit
+          in: query
+          description: Number of reviews per page
+          schema:
+            type: integer
+
+      responses:
+        '200':
+          description: Successful
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  review:
+                    type: string
+                  userid:
+                    type: integer
+  /review:
+    post:
+      tags:
+        - Comments
+      summary: To add new comment to a recipe
+      operationId: addnewComment
+      responses:
+        '201':
+          description: Comment added succesfully
+        '405':
+          description: Invalid Input
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                rating:
+                  type: integer
+                review:
+                  type: string
+components:
+  schemas:
+    Categories:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+    Recipes:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        title:
+          type: string
+        preparationSteps:
+          type: string
+        cookingTime:
+          type: integer
+        servings:
+          type: integer
+        difficultLevel:
+          type: string
+        averageRating:
+          type: number
+        creationDate:
+          type: string
+          format: date-time
+        lastModifiedDate:
+          type: string
+          format: date-time
+        caloriesPerServing:
+          type: integer
+        dietaryRestriction:
+          type: string
+    Ingredients:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+    Review:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        rating:
+          type: number
+          format: decimal
+        review:
+          type: string
+    Tags:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+    Users:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        email:
+          type: string
+        firstName:
+          type: string
+        lastName:
+          type: string
+        gender:
+          type: string
+        phoneNumber:
+          type: string
+        speciality:
+          type: string
+        location:
+          type: string
+        registrationDate:
+          type: string
+          format: date-time
+    Images:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int64
+        url:
+          type: string
